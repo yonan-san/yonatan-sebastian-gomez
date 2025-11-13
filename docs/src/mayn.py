@@ -1,0 +1,1 @@
+print("hola sena,este es mi primer repositorio con github desktop y vs code")
